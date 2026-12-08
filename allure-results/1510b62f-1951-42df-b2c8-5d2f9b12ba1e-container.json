@@ -1,0 +1,1 @@
+{"uuid":"1510b62f-1951-42df-b2c8-5d2f9b12ba1e","name":"com.testCases.TC_002_UserLogin","children":["ecd9dcd0-3ed6-468b-9d8e-dcd0a16f8596"],"befores":[{"name":"Setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1796200023329,"stop":1796200028646}],"afters":[],"start":1796200023280,"stop":1796200031930}

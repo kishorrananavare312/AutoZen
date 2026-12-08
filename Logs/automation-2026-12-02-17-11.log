@@ -1,0 +1,13 @@
+2026-12-02 17:11:10 [main] INFO  com.testCases.TC_005_AddToCart - Opening chrome browser
+2026-12-02 17:11:15 [main] INFO  com.testCases.TC_005_AddToCart - Click on MacBook product
+2026-12-02 17:11:15 [main] INFO  com.testCases.TC_005_AddToCart - Valadating correct product
+2026-12-02 17:11:15 [main] INFO  com.testCases.TC_005_AddToCart - Adding into the cart
+2026-12-02 17:11:15 [main] INFO  com.testCases.TC_005_AddToCart - Valadating Added product into the cart
+2026-12-02 17:11:16 [main] INFO  com.testCases.TC_005_AddToCart - product match to added into the cart
+2026-12-02 17:11:16 [main] INFO  com.testCases.TC_005_AddToCart - Click on open cart
+2026-12-02 17:11:16 [main] INFO  com.testCases.TC_005_AddToCart - show added product into the cart
+2026-12-02 17:11:16 [main] INFO  com.testCases.TC_005_AddToCart - product match to added into the cart
+2026-12-02 17:11:16 [main] INFO  com.testCases.TC_005_AddToCart - Click on view cart
+2026-12-02 17:11:16 [main] INFO  com.testCases.TC_005_AddToCart - show added product to chekcout
+2026-12-02 17:11:16 [main] ERROR com.testCases.TC_005_AddToCart - Exception occurred during confirm added into the cart: expected [Shopping Cart  (0.00kg)] but found [Shopping Cart]
+2026-12-02 17:11:17 [main] INFO  com.testCases.TC_005_AddToCart - Screenshot taken: C:\Users\admin\eclipse-workspace2\AutoZen\Screenshots\addproducttocartunmatch_2026.12.02.17.11.16.png

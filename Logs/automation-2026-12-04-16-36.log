@@ -1,0 +1,14 @@
+2026-12-04 16:36:43 [main] INFO  com.testCases.TC_007_EndToEnd - Opening chrome browser
+2026-12-04 16:36:47 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting UserLogin testcase**********
+2026-12-04 16:36:47 [main] INFO  com.testCases.TC_007_EndToEnd - click on Myaccount
+2026-12-04 16:36:48 [main] INFO  com.testCases.TC_007_EndToEnd - click on Login
+2026-12-04 16:36:48 [main] INFO  com.testCases.TC_007_EndToEnd - Providing login details
+2026-12-04 16:36:50 [main] INFO  com.testCases.TC_007_EndToEnd - Validating login details
+2026-12-04 16:36:50 [main] INFO  com.testCases.TC_007_EndToEnd - Login Successfully
+2026-12-04 16:36:52 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting SearchProduct testcase**********
+2026-12-04 16:36:52 [main] INFO  com.testCases.TC_007_EndToEnd - Enter iMac procuctname
+2026-12-04 16:36:54 [main] INFO  com.testCases.TC_007_EndToEnd - click on Searchproduct
+2026-12-04 16:36:54 [main] INFO  com.testCases.TC_007_EndToEnd - Valadating correct product
+2026-12-04 16:36:54 [main] INFO  com.testCases.TC_007_EndToEnd - product match
+2026-12-04 16:36:54 [main] INFO  com.testCases.TC_007_EndToEnd - Adding into the cart
+2026-12-04 16:36:55 [main] INFO  com.testCases.TC_007_EndToEnd - Valadating Added product into the cart

@@ -1,0 +1,6 @@
+2026-12-02 14:48:29 [main] INFO  com.testCases.TC_005_AddToCart - Opening chrome browser
+2026-12-02 14:48:34 [main] INFO  com.testCases.TC_005_AddToCart - Click on MacBook product
+2026-12-02 14:48:35 [main] INFO  com.testCases.TC_005_AddToCart - Valadating correct product
+2026-12-02 14:48:35 [main] INFO  com.testCases.TC_005_AddToCart - Adding into the cart
+2026-12-02 14:48:35 [main] INFO  com.testCases.TC_005_AddToCart - Valadating Added product into the cart
+2026-12-02 14:48:35 [main] INFO  com.testCases.TC_005_AddToCart - product match

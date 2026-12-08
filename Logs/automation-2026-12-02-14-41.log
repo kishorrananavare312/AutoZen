@@ -1,0 +1,8 @@
+2026-12-02 14:41:38 [main] INFO  com.testCases.TC_005_AddToCart - Opening chrome browser
+2026-12-02 14:41:41 [main] INFO  com.testCases.TC_005_AddToCart - Click on MacBook product
+2026-12-02 14:41:42 [main] INFO  com.testCases.TC_005_AddToCart - Valadating correct product
+2026-12-02 14:41:42 [main] INFO  com.testCases.TC_005_AddToCart - Adding into the cart
+2026-12-02 14:41:42 [main] INFO  com.testCases.TC_005_AddToCart - Valadating Added product into the cart
+2026-12-02 14:41:42 [main] ERROR com.testCases.TC_005_AddToCart - Exception occurred during confirm added into the cart: expected [Success: You have added MacBook to your shopping cart!
+×] but found [Success: You have added MacBook to your shopping cart! x]
+2026-12-02 14:41:42 [main] INFO  com.testCases.TC_005_AddToCart - Screenshot taken: C:\Users\admin\eclipse-workspace2\AutoZen\Screenshots\addproducttocartunmatch_2026.12.02.14.41.42.png

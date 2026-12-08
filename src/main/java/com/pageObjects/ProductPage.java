@@ -15,7 +15,17 @@ public class ProductPage extends BasePage{
 		
 		//Locators
 		@FindBy(xpath = "//a[normalize-space()='iMac']")
-		WebElement productmatch;
+		WebElement productimac;
+		
+   
+		@FindBy(xpath = "//div[@class='caption']//a[contains(text(),'iMac')]")
+		WebElement productimacc;
+		
+		
+		@FindBy(xpath = "//h1[normalize-space()='MacBook']")
+		WebElement productmacbook;
+		
+
 		
 		
 		
@@ -23,12 +33,36 @@ public class ProductPage extends BasePage{
 		public String Productimac()
 		{
 			try {
-				return (productmatch.getText());
+				return (productimac.getText());
 			}
 			catch(Exception e)
 			{
 			 return (e.getMessage());
 			}
 		}
+		
+		public String Productimacc()
+		{
+			try {
+				return (productimacc.getText());
+			}
+			catch(Exception e)
+			{
+			 return (e.getMessage());
+			}
+		}
+		
+		
+		public String Productmacbook()
+		{
+			try {
+				return (productmacbook.getText());
+			}
+			catch(Exception e)
+			{
+			 return (e.getMessage());
+			}
+		}
+		
 
 }

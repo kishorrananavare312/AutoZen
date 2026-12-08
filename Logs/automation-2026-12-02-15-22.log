@@ -1,0 +1,4 @@
+2026-12-02 15:22:40 [main] INFO  com.testCases.TC_006_OpenShoppingCart - Opening chrome browser
+2026-12-02 15:22:44 [main] INFO  com.testCases.TC_006_OpenShoppingCart - Click on open cart
+2026-12-02 15:22:44 [main] INFO  com.testCases.TC_006_OpenShoppingCart - Valadating show added product into the cart
+2026-12-02 15:22:44 [main] INFO  com.testCases.TC_006_OpenShoppingCart - product added into the cart

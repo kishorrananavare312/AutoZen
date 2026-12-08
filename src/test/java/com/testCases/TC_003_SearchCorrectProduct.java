@@ -1,8 +1,13 @@
 package com.testCases;
 
+import static org.testng.Assert.assertTrue;
+
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import com.pageObjects.HomePage;
+import com.pageObjects.LoginPage;
+import com.pageObjects.MyAccountPage;
 import com.pageObjects.ProductPage;
 import com.pageObjects.SearchProductPage;
 import com.testBase.TestBase;
@@ -12,6 +17,7 @@ public class TC_003_SearchCorrectProduct extends TestBase {
 	@Test
 	public void searchproduct() throws InterruptedException
 	{
+		
 		logger.info("*********Starting SearchProduct testcase**********");
 		
 		try {

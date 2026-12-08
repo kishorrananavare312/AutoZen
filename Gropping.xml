@@ -9,7 +9,7 @@
      </run>
 </groups>
  <test  name="Test">
-       <parameter name="browser" value="chrome"></parameter>
+       <parameter name="browser" value="edge"></parameter>
 <classes>
 <class name="com.testCases.TC_001_AccountRegistration"/>
 <class name="com.testCases.TC_002_UserLogin"/>

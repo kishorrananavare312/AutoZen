@@ -4,13 +4,13 @@
   <test thread-count="5" name="Test(failed)">
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="com.testCases.TC_002_UserLogin">
+      <class name="com.testCases.TC_007_EndToEnd">
         <methods>
           <include name="Setup"/>
-          <include name="Userlogin"/>
+          <include name="endtoend"/>
           <include name="Teardown"/>
         </methods>
-      </class> <!-- com.testCases.TC_002_UserLogin -->
+      </class> <!-- com.testCases.TC_007_EndToEnd -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Parallel Suite] -->

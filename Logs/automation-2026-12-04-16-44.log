@@ -1,0 +1,8 @@
+2026-12-04 16:44:00 [main] INFO  com.testCases.TC_007_EndToEnd - Validating login details
+2026-12-04 16:44:00 [main] INFO  com.testCases.TC_007_EndToEnd - Login Successfully
+2026-12-04 16:44:02 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting SearchProduct testcase**********
+2026-12-04 16:44:02 [main] INFO  com.testCases.TC_007_EndToEnd - Enter iMac procuctname
+2026-12-04 16:44:04 [main] INFO  com.testCases.TC_007_EndToEnd - click on Searchproduct
+2026-12-04 16:44:05 [main] INFO  com.testCases.TC_007_EndToEnd - Valadating correct product
+2026-12-04 16:44:05 [main] INFO  com.testCases.TC_007_EndToEnd - product match
+2026-12-04 16:44:05 [main] INFO  com.testCases.TC_007_EndToEnd - Adding into the cart

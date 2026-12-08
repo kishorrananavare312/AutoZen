@@ -1,0 +1,2 @@
+2026-12-04 16:37:05 [main] ERROR com.testCases.TC_007_EndToEnd - Exception occurred during confirm added into the cart: Success message mismatch expected [true] but found [false]
+2026-12-04 16:37:05 [main] INFO  com.testCases.TC_007_EndToEnd - Screenshot taken: C:\Users\admin\eclipse-workspace2\AutoZen\Screenshots\addproducttocartunmatch_2026.12.04.16.37.05.png

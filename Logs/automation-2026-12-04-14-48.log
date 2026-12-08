@@ -1,0 +1,10 @@
+2026-12-04 14:48:00 [main] INFO  com.testCases.TC_005_AddToCart - Valadating correct product
+2026-12-04 14:48:00 [main] INFO  com.testCases.TC_005_AddToCart - Adding into the cart
+2026-12-04 14:48:00 [main] INFO  com.testCases.TC_005_AddToCart - Valadating Added product into the cart
+2026-12-04 14:48:01 [main] INFO  com.testCases.TC_005_AddToCart - product match to added into the cart
+2026-12-04 14:48:01 [main] INFO  com.testCases.TC_005_AddToCart - Click on open cart
+2026-12-04 14:48:01 [main] INFO  com.testCases.TC_005_AddToCart - show added product into the cart
+2026-12-04 14:48:01 [main] INFO  com.testCases.TC_005_AddToCart - product match to added into the cart
+2026-12-04 14:48:01 [main] INFO  com.testCases.TC_005_AddToCart - Click on view cart
+2026-12-04 14:48:01 [main] INFO  com.testCases.TC_005_AddToCart - show added product to chekcout
+2026-12-04 14:48:01 [main] INFO  com.testCases.TC_005_AddToCart - product ready for checkout

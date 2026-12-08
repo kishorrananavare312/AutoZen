@@ -1,0 +1,6 @@
+2026-12-04 15:53:06 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - Opening chrome browser
+2026-12-04 15:53:11 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - *********Starting SearchProduct testcase**********
+2026-12-04 15:53:11 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - Enter iMac procuctname
+2026-12-04 15:53:13 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - click on Searchproduct
+2026-12-04 15:53:14 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - Valadating correct product
+2026-12-04 15:53:14 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - product match

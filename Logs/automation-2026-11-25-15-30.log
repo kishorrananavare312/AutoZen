@@ -1,0 +1,5 @@
+2026-11-25 15:30:40 [main] INFO  com.testCases.TC_001_AccountRegistration - Opening chrome browser
+2026-11-25 15:30:55 [main] INFO  com.testCases.TC_001_AccountRegistration - *********Starting Accountregitration testcase**********
+2026-11-25 15:30:55 [main] INFO  com.testCases.TC_001_AccountRegistration - click on myaccount
+2026-11-25 15:30:56 [main] INFO  com.testCases.TC_001_AccountRegistration - click on Register
+2026-11-25 15:30:56 [main] INFO  com.testCases.TC_001_AccountRegistration - Providing customer details

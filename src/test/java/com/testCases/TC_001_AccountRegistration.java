@@ -9,7 +9,7 @@ import com.testBase.TestBase;
 
 public class TC_001_AccountRegistration extends TestBase {
 	
- @Test(groups={"Sanity"})
+ @Test(groups={"Regression","Sanity"})
   public void accountregistrationverify() throws InterruptedException
   {
 	 

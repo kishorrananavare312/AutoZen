@@ -1,0 +1,30 @@
+2026-12-04 17:02:32 [main] INFO  com.testCases.TC_007_EndToEnd - Opening chrome browser
+2026-12-04 17:02:35 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting UserLogin testcase**********
+2026-12-04 17:02:35 [main] INFO  com.testCases.TC_007_EndToEnd - click on Myaccount
+2026-12-04 17:02:36 [main] INFO  com.testCases.TC_007_EndToEnd - click on Login
+2026-12-04 17:02:36 [main] INFO  com.testCases.TC_007_EndToEnd - Providing login details
+2026-12-04 17:02:36 [main] INFO  com.testCases.TC_007_EndToEnd - Validating login details
+2026-12-04 17:02:38 [main] INFO  com.testCases.TC_007_EndToEnd - Login Successfully
+2026-12-04 17:02:40 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting SearchProduct testcase**********
+2026-12-04 17:02:40 [main] INFO  com.testCases.TC_007_EndToEnd - Enter iMac procuctname
+2026-12-04 17:02:42 [main] INFO  com.testCases.TC_007_EndToEnd - click on Searchproduct
+2026-12-04 17:02:42 [main] INFO  com.testCases.TC_007_EndToEnd - Valadating correct product
+2026-12-04 17:02:42 [main] INFO  com.testCases.TC_007_EndToEnd - product match
+2026-12-04 17:02:42 [main] INFO  com.testCases.TC_007_EndToEnd - Adding into the cart
+2026-12-04 17:02:43 [main] INFO  com.testCases.TC_007_EndToEnd - Ready to the cart
+2026-12-04 17:02:43 [main] INFO  com.testCases.TC_007_EndToEnd - Valadating Added product into the cart
+2026-12-04 17:02:44 [main] INFO  com.testCases.TC_007_EndToEnd - product match to added into the cart
+2026-12-04 17:02:44 [main] INFO  com.testCases.TC_007_EndToEnd - Opening Shopping cart
+2026-12-04 17:02:44 [main] INFO  com.testCases.TC_007_EndToEnd - Click on open cart
+2026-12-04 17:02:44 [main] INFO  com.testCases.TC_007_EndToEnd - show added product into the cart
+2026-12-04 17:02:44 [main] ERROR com.testCases.TC_007_EndToEnd - Exception occurred during confirm added into the cart: expected [stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.38)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: '4.48.0', revision: '27f5213 27f5213055e28398a5105b7892b7a3bb2012a6ef'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4cde867ed152d689a6d81758353f9011, getElementText {id=f.C897E2F4EC5FD4841930E85B24D6E9A5.d.34F266EFFC434881705E7DADB5DE50CB.e.546}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.38, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54292}, goog:processID: 13436, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54292/devtoo..., se:cdpVersion: 158.0.8127.38, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (4cde867ed152d689a6d81758353f9011)] -> xpath: //td[@class='text-left']]
+Session ID: 4cde867ed152d689a6d81758353f9011] but found [iMac]
+2026-12-04 17:02:44 [main] INFO  com.testCases.TC_007_EndToEnd - Screenshot taken: C:\Users\admin\eclipse-workspace2\AutoZen\Screenshots\addproducttocartunmatch_2026.12.04.17.02.44.png

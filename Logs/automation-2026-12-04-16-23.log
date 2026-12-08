@@ -1,0 +1,13 @@
+2026-12-04 16:23:24 [main] INFO  com.testCases.TC_007_EndToEnd - Opening chrome browser
+2026-12-04 16:23:28 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting UserLogin testcase**********
+2026-12-04 16:23:28 [main] INFO  com.testCases.TC_007_EndToEnd - click on Myaccount
+2026-12-04 16:23:29 [main] INFO  com.testCases.TC_007_EndToEnd - click on Login
+2026-12-04 16:23:29 [main] INFO  com.testCases.TC_007_EndToEnd - Providing login details
+2026-12-04 16:23:29 [main] INFO  com.testCases.TC_007_EndToEnd - Validating login details
+2026-12-04 16:23:31 [main] INFO  com.testCases.TC_007_EndToEnd - Login Successfully
+2026-12-04 16:23:33 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting SearchProduct testcase**********
+2026-12-04 16:23:33 [main] INFO  com.testCases.TC_007_EndToEnd - Enter iMac procuctname
+2026-12-04 16:23:35 [main] INFO  com.testCases.TC_007_EndToEnd - click on Searchproduct
+2026-12-04 16:23:36 [main] INFO  com.testCases.TC_007_EndToEnd - Valadating correct product
+2026-12-04 16:23:38 [main] ERROR com.testCases.TC_007_EndToEnd - Exception occurred during confirm added into the cart: expected [] but found [iMac]
+2026-12-04 16:23:38 [main] INFO  com.testCases.TC_007_EndToEnd - Screenshot taken: C:\Users\admin\eclipse-workspace2\AutoZen\Screenshots\addproducttocartunmatch_2026.12.04.16.23.38.png

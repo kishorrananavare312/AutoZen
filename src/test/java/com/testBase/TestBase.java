@@ -68,7 +68,7 @@ public void Setup(String br) throws IOException
 	
 }
 
-@AfterClass
+@AfterClass(alwaysRun = true)
 public void Teardown()
 {
 	driver.close();
@@ -94,6 +94,9 @@ public String alphanumeric() {
 
  return generatestring + "@" + generatenumber;
 }
+
+
+
 
 public String CaptureScreen(String tname) {
 	String timestamp = new SimpleDateFormat("yyyy.MM.dd.HH.mm.ss").format(new Date());

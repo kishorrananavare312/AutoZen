@@ -1,0 +1,1 @@
+{"uuid":"b292de85-bad7-4aa1-8311-f86970e3ca9f","name":"com.testCases.TC_007_EndToEnd","children":["58457910-9ac5-4d51-99c6-26036c55d113"],"befores":[{"name":"Setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1796381603498,"stop":1796381608484}],"afters":[],"start":1796381603442,"stop":1796381618460}

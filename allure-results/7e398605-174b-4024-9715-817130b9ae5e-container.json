@@ -1,0 +1,1 @@
+{"uuid":"7e398605-174b-4024-9715-817130b9ae5e","name":"com.testCases.TC_001_AccountRegistration","children":["66846eb3-590c-43bb-a050-d58dead32c5c"],"befores":[{"name":"Setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1796200154940,"stop":1796200159109}],"afters":[],"start":1796200154889,"stop":1796200171210}

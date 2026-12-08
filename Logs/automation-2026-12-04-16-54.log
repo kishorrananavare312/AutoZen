@@ -1,0 +1,3 @@
+2026-12-04 16:54:37 [main] INFO  com.testCases.TC_007_EndToEnd - Opening chrome browser
+2026-12-04 16:54:42 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting UserLogin testcase**********
+2026-12-04 16:54:42 [main] INFO  com.testCases.TC_007_EndToEnd - click on Myaccount

@@ -1,0 +1,13 @@
+2026-12-04 15:40:21 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - Opening chrome browser
+2026-12-04 15:40:26 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - *********Starting UserLogin testcase**********
+2026-12-04 15:40:26 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - click on Myaccount
+2026-12-04 15:40:26 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - click on Login
+2026-12-04 15:40:26 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - Providing login details
+2026-12-04 15:40:27 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - Validating login details
+2026-12-04 15:40:29 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - Login Successfully
+2026-12-04 15:40:29 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - *********Starting SearchProduct testcase**********
+2026-12-04 15:40:29 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - Enter iMac procuctname
+2026-12-04 15:40:31 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - click on Searchproduct
+2026-12-04 15:40:31 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - Valadating correct product
+2026-12-04 15:40:31 [main] ERROR com.testCases.TC_003_SearchCorrectProduct - Exception occurred during confirm product name: expected [] but found [iMac]
+2026-12-04 15:40:31 [main] INFO  com.testCases.TC_003_SearchCorrectProduct - Screenshot taken: C:\Users\admin\eclipse-workspace2\AutoZen\Screenshots\productunmatch_2026.12.04.15.40.31.png

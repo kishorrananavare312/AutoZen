@@ -2,19 +2,19 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-10-15T20:26:59 IST" name="Parallel Suite" finished-at="2026-10-15T20:27:20 IST" duration-ms="20975">
+  <suite started-at="2026-11-25T15:31:51 IST" name="Parallel Suite" finished-at="2026-11-25T15:32:21 IST" duration-ms="30014">
     <groups>
       <group name="Sanity">
-        <method signature="TC_001_AccountRegistration.accountregistrationverify()[pri:0, instance:com.testCases.TC_001_AccountRegistration@4fc5e095]" name="accountregistrationverify" class="com.testCases.TC_001_AccountRegistration"/>
-        <method signature="TC_002_UserLogin.Userlogin()[pri:0, instance:com.testCases.TC_002_UserLogin@4bef0fe3]" name="Userlogin" class="com.testCases.TC_002_UserLogin"/>
+        <method signature="TC_001_AccountRegistration.accountregistrationverify()[pri:0, instance:com.testCases.TC_001_AccountRegistration@f73dcd6]" name="accountregistrationverify" class="com.testCases.TC_001_AccountRegistration"/>
+        <method signature="TC_002_UserLogin.Userlogin()[pri:0, instance:com.testCases.TC_002_UserLogin@4cc6fa2a]" name="Userlogin" class="com.testCases.TC_002_UserLogin"/>
       </group> <!-- Sanity -->
       <group name="Regression">
-        <method signature="TC_002_UserLogin.Userlogin()[pri:0, instance:com.testCases.TC_002_UserLogin@4bef0fe3]" name="Userlogin" class="com.testCases.TC_002_UserLogin"/>
+        <method signature="TC_002_UserLogin.Userlogin()[pri:0, instance:com.testCases.TC_002_UserLogin@4cc6fa2a]" name="Userlogin" class="com.testCases.TC_002_UserLogin"/>
       </group> <!-- Regression -->
     </groups>
-    <test started-at="2026-10-15T20:26:59 IST" name="Test" finished-at="2026-10-15T20:27:20 IST" duration-ms="20975">
+    <test started-at="2026-11-25T15:31:51 IST" name="Test" finished-at="2026-11-25T15:32:21 IST" duration-ms="30014">
       <class name="com.testCases.TC_001_AccountRegistration">
-        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:com.testCases.TC_001_AccountRegistration@4fc5e095]" started-at="2026-10-15T20:26:59 IST" name="Setup" finished-at="2026-10-15T20:27:02 IST" duration-ms="3476" status="PASS">
+        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:com.testCases.TC_001_AccountRegistration@f73dcd6]" started-at="2026-11-25T15:31:51 IST" name="Setup" finished-at="2026-11-25T15:31:58 IST" duration-ms="6722" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -25,17 +25,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Setup -->
-        <test-method signature="accountregistrationverify()[pri:0, instance:com.testCases.TC_001_AccountRegistration@4fc5e095]" started-at="2026-10-15T20:27:02 IST" name="accountregistrationverify" finished-at="2026-10-15T20:27:09 IST" duration-ms="6412" status="PASS">
+        <test-method signature="accountregistrationverify()[pri:0, instance:com.testCases.TC_001_AccountRegistration@f73dcd6]" started-at="2026-11-25T15:31:58 IST" name="accountregistrationverify" finished-at="2026-11-25T15:32:06 IST" duration-ms="8071" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- accountregistrationverify -->
-        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.testCases.TC_001_AccountRegistration@4fc5e095]" started-at="2026-10-15T20:27:09 IST" name="Teardown" finished-at="2026-10-15T20:27:09 IST" duration-ms="177" status="PASS">
+        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.testCases.TC_001_AccountRegistration@f73dcd6]" started-at="2026-11-25T15:32:06 IST" name="Teardown" finished-at="2026-11-25T15:32:07 IST" duration-ms="458" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Teardown -->
       </class> <!-- com.testCases.TC_001_AccountRegistration -->
       <class name="com.testCases.TC_003_SearchCorrectProduct">
-        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:com.testCases.TC_003_SearchCorrectProduct@62ea3440]" started-at="2026-10-15T20:27:14 IST" name="Setup" finished-at="2026-10-15T20:27:17 IST" duration-ms="2530" status="PASS">
+        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:com.testCases.TC_003_SearchCorrectProduct@40f1be1b]" started-at="2026-11-25T15:32:14 IST" name="Setup" finished-at="2026-11-25T15:32:18 IST" duration-ms="3569" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -46,17 +46,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Setup -->
-        <test-method signature="searchproduct()[pri:0, instance:com.testCases.TC_003_SearchCorrectProduct@62ea3440]" started-at="2026-10-15T20:27:17 IST" name="searchproduct" finished-at="2026-10-15T20:27:19 IST" duration-ms="2605" status="PASS">
+        <test-method signature="searchproduct()[pri:0, instance:com.testCases.TC_003_SearchCorrectProduct@40f1be1b]" started-at="2026-11-25T15:32:18 IST" name="searchproduct" finished-at="2026-11-25T15:32:21 IST" duration-ms="3017" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- searchproduct -->
-        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.testCases.TC_003_SearchCorrectProduct@62ea3440]" started-at="2026-10-15T20:27:19 IST" name="Teardown" finished-at="2026-10-15T20:27:20 IST" duration-ms="201" status="PASS">
+        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.testCases.TC_003_SearchCorrectProduct@40f1be1b]" started-at="2026-11-25T15:32:21 IST" name="Teardown" finished-at="2026-11-25T15:32:21 IST" duration-ms="590" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Teardown -->
       </class> <!-- com.testCases.TC_003_SearchCorrectProduct -->
       <class name="com.testCases.TC_002_UserLogin">
-        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:com.testCases.TC_002_UserLogin@4bef0fe3]" started-at="2026-10-15T20:27:09 IST" name="Setup" finished-at="2026-10-15T20:27:12 IST" duration-ms="3047" status="PASS">
+        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:com.testCases.TC_002_UserLogin@4cc6fa2a]" started-at="2026-11-25T15:32:07 IST" name="Setup" finished-at="2026-11-25T15:32:10 IST" duration-ms="3762" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -67,11 +67,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Setup -->
-        <test-method signature="Userlogin()[pri:0, instance:com.testCases.TC_002_UserLogin@4bef0fe3]" started-at="2026-10-15T20:27:12 IST" name="Userlogin" finished-at="2026-10-15T20:27:14 IST" duration-ms="2208" status="PASS">
+        <test-method signature="Userlogin()[pri:0, instance:com.testCases.TC_002_UserLogin@4cc6fa2a]" started-at="2026-11-25T15:32:10 IST" name="Userlogin" finished-at="2026-11-25T15:32:14 IST" duration-ms="3372" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Userlogin -->
-        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.testCases.TC_002_UserLogin@4bef0fe3]" started-at="2026-10-15T20:27:14 IST" name="Teardown" finished-at="2026-10-15T20:27:14 IST" duration-ms="141" status="PASS">
+        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.testCases.TC_002_UserLogin@4cc6fa2a]" started-at="2026-11-25T15:32:14 IST" name="Teardown" finished-at="2026-11-25T15:32:14 IST" duration-ms="184" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Teardown -->

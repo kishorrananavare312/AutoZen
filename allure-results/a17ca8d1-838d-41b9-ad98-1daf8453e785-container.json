@@ -1,0 +1,1 @@
+{"uuid":"a17ca8d1-838d-41b9-ad98-1daf8453e785","name":"com.testCases.TC_005_AddToCart","children":["0a39d217-77c1-4e6c-b198-9d31f01ee7ab"],"befores":[{"name":"Setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1796375865356,"stop":1796375879524}],"afters":[],"start":1796375865295,"stop":1796375881902}
