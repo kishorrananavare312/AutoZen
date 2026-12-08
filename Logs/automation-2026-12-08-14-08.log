@@ -1,0 +1,10 @@
+2026-12-08 14:08:48 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\admin\eclipse-workspace2\AutoZen\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-12-08 14:08:49 [main] INFO  com.testCases.TC_007_EndToEnd - Opening chrome browser
+2026-12-08 14:08:54 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting UserLogin testcase**********
+2026-12-08 14:08:54 [main] INFO  com.testCases.TC_007_EndToEnd - click on Myaccount
+2026-12-08 14:08:55 [main] INFO  com.testCases.TC_007_EndToEnd - click on Login
+2026-12-08 14:08:55 [main] INFO  com.testCases.TC_007_EndToEnd - Providing login details
+2026-12-08 14:08:56 [main] INFO  com.testCases.TC_007_EndToEnd - Validating login details
+2026-12-08 14:08:56 [main] INFO  com.testCases.TC_007_EndToEnd - Login Successfully
+2026-12-08 14:08:58 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting SearchProduct testcase**********
+2026-12-08 14:08:58 [main] INFO  com.testCases.TC_007_EndToEnd - Enter iMac procuctname
