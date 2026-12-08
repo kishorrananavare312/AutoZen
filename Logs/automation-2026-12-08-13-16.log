@@ -1,0 +1,2 @@
+2026-12-08 13:16:56 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\admin\eclipse-workspace2\AutoZen\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-12-08 13:16:57 [main] INFO  com.testCases.TC_007_EndToEnd - Opening chrome browser

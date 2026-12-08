@@ -2,3 +2,7 @@ C:\Users\admin\eclipse-workspace2\AutoZen\src\test\java\com\testBase\TestBase.ja
 C:\Users\admin\eclipse-workspace2\AutoZen\src\test\java\com\testCases\TC_001_AccountRegistration.java
 C:\Users\admin\eclipse-workspace2\AutoZen\src\test\java\com\testCases\TC_002_UserLogin.java
 C:\Users\admin\eclipse-workspace2\AutoZen\src\test\java\com\testCases\TC_003_SearchCorrectProduct.java
+C:\Users\admin\eclipse-workspace2\AutoZen\src\test\java\com\testCases\TC_004_SearchHomeProduct.java
+C:\Users\admin\eclipse-workspace2\AutoZen\src\test\java\com\testCases\TC_005_AddToCart.java
+C:\Users\admin\eclipse-workspace2\AutoZen\src\test\java\com\testCases\TC_006_OpenShoppingCart.java
+C:\Users\admin\eclipse-workspace2\AutoZen\src\test\java\com\testCases\TC_007_EndToEnd.java

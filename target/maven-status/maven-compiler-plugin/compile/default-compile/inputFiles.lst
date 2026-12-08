@@ -3,5 +3,9 @@ C:\Users\admin\eclipse-workspace2\AutoZen\src\main\java\com\pageObjects\BasePage
 C:\Users\admin\eclipse-workspace2\AutoZen\src\main\java\com\pageObjects\HomePage.java
 C:\Users\admin\eclipse-workspace2\AutoZen\src\main\java\com\pageObjects\LoginPage.java
 C:\Users\admin\eclipse-workspace2\AutoZen\src\main\java\com\pageObjects\MyAccountPage.java
+C:\Users\admin\eclipse-workspace2\AutoZen\src\main\java\com\pageObjects\OpenShoppingCart.java
 C:\Users\admin\eclipse-workspace2\AutoZen\src\main\java\com\pageObjects\ProductPage.java
+C:\Users\admin\eclipse-workspace2\AutoZen\src\main\java\com\pageObjects\SearchHomeProduct.java
 C:\Users\admin\eclipse-workspace2\AutoZen\src\main\java\com\pageObjects\SearchProductPage.java
+C:\Users\admin\eclipse-workspace2\AutoZen\src\main\java\com\pageObjects\ShoppingCart.java
+C:\Users\admin\eclipse-workspace2\AutoZen\src\main\java\com\pageObjects\ViewShoppingCart.java

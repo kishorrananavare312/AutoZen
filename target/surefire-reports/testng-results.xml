@@ -1,20 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-25T15:31:51 IST" name="Parallel Suite" finished-at="2026-11-25T15:32:21 IST" duration-ms="30014">
+  <suite started-at="2026-12-08T13:25:21 IST" name="Parallel Suite" finished-at="2026-12-08T13:25:37 IST" duration-ms="15276">
     <groups>
-      <group name="Sanity">
-        <method signature="TC_001_AccountRegistration.accountregistrationverify()[pri:0, instance:com.testCases.TC_001_AccountRegistration@f73dcd6]" name="accountregistrationverify" class="com.testCases.TC_001_AccountRegistration"/>
-        <method signature="TC_002_UserLogin.Userlogin()[pri:0, instance:com.testCases.TC_002_UserLogin@4cc6fa2a]" name="Userlogin" class="com.testCases.TC_002_UserLogin"/>
-      </group> <!-- Sanity -->
-      <group name="Regression">
-        <method signature="TC_002_UserLogin.Userlogin()[pri:0, instance:com.testCases.TC_002_UserLogin@4cc6fa2a]" name="Userlogin" class="com.testCases.TC_002_UserLogin"/>
-      </group> <!-- Regression -->
     </groups>
-    <test started-at="2026-11-25T15:31:51 IST" name="Test" finished-at="2026-11-25T15:32:21 IST" duration-ms="30014">
-      <class name="com.testCases.TC_001_AccountRegistration">
-        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:com.testCases.TC_001_AccountRegistration@f73dcd6]" started-at="2026-11-25T15:31:51 IST" name="Setup" finished-at="2026-11-25T15:31:58 IST" duration-ms="6722" status="PASS">
+    <test started-at="2026-12-08T13:25:21 IST" name="Test" finished-at="2026-12-08T13:25:37 IST" duration-ms="15276">
+      <class name="com.testCases.TC_007_EndToEnd">
+        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:com.testCases.TC_007_EndToEnd@590c73d3]" started-at="2026-12-08T13:25:22 IST" name="Setup" finished-at="2026-12-08T13:25:26 IST" duration-ms="4719" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -25,57 +18,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Setup -->
-        <test-method signature="accountregistrationverify()[pri:0, instance:com.testCases.TC_001_AccountRegistration@f73dcd6]" started-at="2026-11-25T15:31:58 IST" name="accountregistrationverify" finished-at="2026-11-25T15:32:06 IST" duration-ms="8071" status="PASS">
+        <test-method signature="endtoend()[pri:0, instance:com.testCases.TC_007_EndToEnd@590c73d3]" started-at="2026-12-08T13:25:26 IST" name="endtoend" finished-at="2026-12-08T13:25:36 IST" duration-ms="10140" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- accountregistrationverify -->
-        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.testCases.TC_001_AccountRegistration@f73dcd6]" started-at="2026-11-25T15:32:06 IST" name="Teardown" finished-at="2026-11-25T15:32:07 IST" duration-ms="458" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Teardown -->
-      </class> <!-- com.testCases.TC_001_AccountRegistration -->
-      <class name="com.testCases.TC_003_SearchCorrectProduct">
-        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:com.testCases.TC_003_SearchCorrectProduct@40f1be1b]" started-at="2026-11-25T15:32:14 IST" name="Setup" finished-at="2026-11-25T15:32:18 IST" duration-ms="3569" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Setup -->
-        <test-method signature="searchproduct()[pri:0, instance:com.testCases.TC_003_SearchCorrectProduct@40f1be1b]" started-at="2026-11-25T15:32:18 IST" name="searchproduct" finished-at="2026-11-25T15:32:21 IST" duration-ms="3017" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- searchproduct -->
-        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.testCases.TC_003_SearchCorrectProduct@40f1be1b]" started-at="2026-11-25T15:32:21 IST" name="Teardown" finished-at="2026-11-25T15:32:21 IST" duration-ms="590" status="PASS">
+        </test-method> <!-- endtoend -->
+        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.testCases.TC_007_EndToEnd@590c73d3]" started-at="2026-12-08T13:25:37 IST" name="Teardown" finished-at="2026-12-08T13:25:37 IST" duration-ms="207" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Teardown -->
-      </class> <!-- com.testCases.TC_003_SearchCorrectProduct -->
-      <class name="com.testCases.TC_002_UserLogin">
-        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:com.testCases.TC_002_UserLogin@4cc6fa2a]" started-at="2026-11-25T15:32:07 IST" name="Setup" finished-at="2026-11-25T15:32:10 IST" duration-ms="3762" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Setup -->
-        <test-method signature="Userlogin()[pri:0, instance:com.testCases.TC_002_UserLogin@4cc6fa2a]" started-at="2026-11-25T15:32:10 IST" name="Userlogin" finished-at="2026-11-25T15:32:14 IST" duration-ms="3372" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Userlogin -->
-        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.testCases.TC_002_UserLogin@4cc6fa2a]" started-at="2026-11-25T15:32:14 IST" name="Teardown" finished-at="2026-11-25T15:32:14 IST" duration-ms="184" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Teardown -->
-      </class> <!-- com.testCases.TC_002_UserLogin -->
+      </class> <!-- com.testCases.TC_007_EndToEnd -->
     </test> <!-- Test -->
   </suite> <!-- Parallel Suite -->
 </testng-results>

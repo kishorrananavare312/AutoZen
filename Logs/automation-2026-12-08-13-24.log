@@ -1,0 +1,24 @@
+2026-12-08 13:24:36 [main] INFO  com.testCases.TC_007_EndToEnd - Opening chrome browser
+2026-12-08 13:24:41 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting UserLogin testcase**********
+2026-12-08 13:24:41 [main] INFO  com.testCases.TC_007_EndToEnd - click on Myaccount
+2026-12-08 13:24:41 [main] INFO  com.testCases.TC_007_EndToEnd - click on Login
+2026-12-08 13:24:41 [main] INFO  com.testCases.TC_007_EndToEnd - Providing login details
+2026-12-08 13:24:44 [main] INFO  com.testCases.TC_007_EndToEnd - Validating login details
+2026-12-08 13:24:44 [main] INFO  com.testCases.TC_007_EndToEnd - Login Successfully
+2026-12-08 13:24:46 [main] INFO  com.testCases.TC_007_EndToEnd - *********Starting SearchProduct testcase**********
+2026-12-08 13:24:46 [main] INFO  com.testCases.TC_007_EndToEnd - Enter iMac procuctname
+2026-12-08 13:24:48 [main] INFO  com.testCases.TC_007_EndToEnd - click on Searchproduct
+2026-12-08 13:24:48 [main] INFO  com.testCases.TC_007_EndToEnd - Valadating correct product
+2026-12-08 13:24:49 [main] INFO  com.testCases.TC_007_EndToEnd - product match
+2026-12-08 13:24:49 [main] INFO  com.testCases.TC_007_EndToEnd - Adding into the cart
+2026-12-08 13:24:50 [main] INFO  com.testCases.TC_007_EndToEnd - Ready to the cart
+2026-12-08 13:24:50 [main] INFO  com.testCases.TC_007_EndToEnd - Valadating Added product into the cart
+2026-12-08 13:24:50 [main] INFO  com.testCases.TC_007_EndToEnd - product match to added into the cart
+2026-12-08 13:24:50 [main] INFO  com.testCases.TC_007_EndToEnd - Opening Shopping cart
+2026-12-08 13:24:50 [main] INFO  com.testCases.TC_007_EndToEnd - Click on open cart
+2026-12-08 13:24:50 [main] INFO  com.testCases.TC_007_EndToEnd - show added product into the cart
+2026-12-08 13:24:50 [main] INFO  com.testCases.TC_007_EndToEnd - product match to added into the cart
+2026-12-08 13:24:50 [main] INFO  com.testCases.TC_007_EndToEnd - View Shopping cart for checkout
+2026-12-08 13:24:50 [main] INFO  com.testCases.TC_007_EndToEnd - Click on view cart
+2026-12-08 13:24:51 [main] INFO  com.testCases.TC_007_EndToEnd - show added product to chekcout
+2026-12-08 13:24:51 [main] INFO  com.testCases.TC_007_EndToEnd - product ready for checkout
