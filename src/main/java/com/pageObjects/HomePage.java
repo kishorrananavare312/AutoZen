@@ -13,7 +13,7 @@ public class HomePage extends BasePage{
 	
 	
 	//Locators
-	@FindBy(xpath="//span[normalize-space()='My Account']")
+	@FindBy(xpath="//a[@title='My Account' and contains(@class,'dropdown-toggle')]")
 	WebElement lnkmyaccount;
 	
 	  @FindBy(xpath = "//a[normalize-space()='Register']")
